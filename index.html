@@ -34,7 +34,7 @@
         nav a:hover { color: var(--accent); }
 
         .hero {
-            min-height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+            min-height: 50vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
             text-align: center; padding: 140px 10% 40px 10%; background: radial-gradient(circle at center, #ffffff 0%, var(--bg-main) 100%);
         }
         .hero h1 { font-family: var(--font-heading); font-size: 3.5rem; line-height: 1.2; margin-bottom: 1.5rem; }
@@ -49,13 +49,12 @@
         .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2.5rem; margin-bottom: 4rem; }
         .product-card { background-color: var(--bg-surface); border: 1px solid rgba(0, 0, 0, 0.04); padding: 1.5rem; text-align: center; transition: all 0.3s; border-radius: 4px; }
         .product-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05); border-color: var(--accent-gold); }
-        .image-wrapper { width: 100%; height: 280px; background-color: #fcfbfa; margin-bottom: 1.5rem; overflow: hidden; border-radius: 4px; }
-        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+        .image-wrapper { width: 100%; height: 280px; background-color: #fcfbfa; margin-bottom: 1.5rem; overflow: hidden; border-radius: 4px; display: flex; align-items: center; justify-content: center; }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; background: #fff; }
         .product-card h3 { font-family: var(--font-heading); font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-dark); }
         .product-card p { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1rem; height: 35px; overflow: hidden; }
         .product-price { font-size: 1.1rem; font-weight: 600; color: var(--accent); }
 
-        /* Instagram Aesthetic Section */
         .instagram-showcase { background-color: #ffffff; padding: 6rem 7%; border-top: 1px solid rgba(0, 0, 0, 0.02); text-align: center; }
         .insta-profile-card { max-width: 450px; margin: 0 auto 3rem auto; padding: 1.5rem; background: var(--bg-main); border-radius: 8px; border: 1px solid rgba(0,0,0,0.03); display: flex; align-items: center; justify-content: space-between; }
         .insta-info { display: flex; align-items: center; gap: 1rem; text-align: left; }
@@ -81,7 +80,6 @@
         .btn-submit { width: 100%; background-color: var(--text-dark); color: #ffffff; border: none; padding: 0.9rem; font-size: 1rem; cursor: pointer; border-radius: 4px; transition: background 0.2s; }
         .btn-submit:hover { background-color: var(--accent); }
 
-        /* Live Chat Widget */
         .chat-widget { position: fixed; bottom: 30px; right: 30px; z-index: 2000; }
         .chat-button { width: 55px; height: 55px; background-color: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffffff; font-size: 1.3rem; cursor: pointer; box-shadow: 0 5px 20px rgba(158,42,43,0.3); }
         .chat-box { position: absolute; bottom: 70px; right: 0; width: 300px; background: #ffffff; border-radius: 10px; box-shadow: 0 5px 25px rgba(0,0,0,0.1); display: none; overflow: hidden; border: 1px solid rgba(0,0,0,0.05); }
@@ -109,7 +107,7 @@
 
     <section class="hero" id="home">
         <h1>Custom Aesthetics Crafted For <span>You</span></h1>
-        <p>Premium customized apparel, signature custom typography mugs, premium wall frames, and corporate gift curations designed cleanly for your expression.</p>
+        <p>Premium customized apparel, signature custom typography mugs, and curated gift boxes designed with pure minimalist perfection.</p>
     </section>
 
     <!-- MAIN CATALOGUE SECTION -->
@@ -118,31 +116,31 @@
         <!-- CATEGORY: MUGS -->
         <div class="section-header">
             <h2>Signature Custom Mugs</h2>
-            <p>Premium ceramic drinkware with rich typographic alignment layers</p>
+            <p>Premium ceramic drinkware featuring high-end text and photo customizations</p>
         </div>
         <div class="products-grid">
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=500&auto=format&fit=crop" alt="Simple Mug"></div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=400&auto=format&fit=crop" alt="Simple Mug"></div>
                 <h3>Simple Custom Mug</h3>
-                <p>Minimalist luxury glossy look holding beautifully rendered name styles.</p>
+                <p>Minimalist typography alignment layered beautifully on gloss ceramic.</p>
                 <div class="product-price">Rs. 1,550</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=500&auto=format&fit=crop" alt="Heart Handle Mug"></div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=400&auto=format&fit=crop" alt="Heart Handle Mug"></div>
                 <h3>Mug with Heart Handle</h3>
-                <p>Exquisite romantic heart handle geometry with elegant premium prints.</p>
+                <p>Exquisite custom layout matched elegantly with a romantic handle frame.</p>
                 <div class="product-price">Rs. 1,750</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1539224714445-43955a6d8ebd?q=80&w=500&auto=format&fit=crop" alt="Magic Mug"></div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1539268449077-4ac795fa4499?q=80&w=400&auto=format&fit=crop" alt="Magic Mug"></div>
                 <h3>Custom Magic Mug</h3>
-                <p>Heat-activated transition variant that reveals custom prints beautifully.</p>
+                <p>Premium heat-activated transition revealing your favorite memory layers.</p>
                 <div class="product-price">Rs. 1,850</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1517256064527-09c53b2d0c6b?q=80&w=500&auto=format&fit=crop" alt="Coloured Mug"></div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1517256064527-09c53b2d0c6b?q=80&w=400&auto=format&fit=crop" alt="Coloured Mug"></div>
                 <h3>Premium Coloured Mug</h3>
-                <p>Stunning contrast inside-colour layout paired with clean typography elements.</p>
+                <p>Stunning contrasting color accent matched with crisp vector designs.</p>
                 <div class="product-price">Rs. 1,900</div>
             </div>
         </div>
@@ -150,66 +148,52 @@
         <!-- CATEGORY: SHIRTS -->
         <div class="section-header">
             <h2>Customize Name Shirts</h2>
-            <p>Premium heavy cotton tailored silhouettes featuring sleek text configurations</p>
+            <p>Premium premium-weight cotton tailored beautifully with your custom text layouts</p>
         </div>
         <div class="products-grid">
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=500&auto=format&fit=crop" alt="Aesthetic Typography Tee"></div>
-                <h3>Aesthetic Typography Tee</h3>
-                <p>Minimalist layout text placement structures across premium soft fabric structures.</p>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=400&auto=format&fit=crop" alt="White Typography Tee"></div>
+                <h3>Aesthetic Typography White Tee</h3>
+                <p>Bold statement layout structure custom configured with your name elements.</p>
                 <div class="product-price">Rs. 1,850</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=500&auto=format&fit=crop" alt="Signature Font Black Tee"></div>
-                <h3>Signature Font Black Tee</h3>
-                <p>Exquisite clean high-density text contrast custom-tailored for names.</p>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?q=80&w=400&auto=format&fit=crop" alt="Minimalist Black Tee"></div>
+                <h3>Signature Minimalist Black Tee</h3>
+                <p>Clean alignment design patterns customized perfectly to fit your style guidelines.</p>
                 <div class="product-price">Rs. 1,850</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=500&auto=format&fit=crop" alt="Custom Graphic Monogram Hoodie"></div>
-                <h3>Custom Monogram Hoodie</h3>
-                <p>Warm cozy drop-shoulder variant holding sleek initial line layers on front/back.</p>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=400&auto=format&fit=crop" alt="Urban Tee"></div>
+                <h3>Premium Urban Typography Tee</h3>
+                <p>Sleek modern layout aesthetics showcasing unique identity signatures.</p>
                 <div class="product-price">Rs. 1,850</div>
             </div>
-        </div>
-
-        <!-- CATEGORY: PHOTO FRAMES -->
-        <div class="section-header">
-            <h2>Luxury Custom Photo Frames</h2>
-            <p>High-end structural borders and pristine photo glass layers for memory preservation</p>
-        </div>
-        <div class="products-grid">
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1531243269054-5ebf6f3b0b6e?q=80&w=500&auto=format&fit=crop" alt="Minimalist Wall Frame"></div>
-                <h3>Minimalist Elegant Studio Frame</h3>
-                <p>Sleek matte borders designed perfectly to match modern room layouts and aesthetics.</p>
-                <div class="product-price">Rs. 2,450</div>
-            </div>
-            <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?q=80&w=500&auto=format&fit=crop" alt="Classic Wooden Portrait Border"></div>
-                <h3>Classic Portrait Border Frame</h3>
-                <p>High-end structure detailing created for elegant preservation of digital artifacts.</p>
-                <div class="product-price">Rs. 2,450</div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?q=80&w=400&auto=format&fit=crop" alt="Urdu Poetry Tee"></div>
+                <h3>Aesthetic Urdu Poetry Tee</h3>
+                <p>Deep poetic lines paired beautifully with gorgeous heart iconography.</p>
+                <div class="product-price">Rs. 1,850</div>
             </div>
         </div>
 
         <!-- CATEGORY: GIFT PACKAGES -->
         <div class="section-header">
-            <h2>Premium Executive Gift Curations</h2>
-            <p>Bespoke packaging holding signature watch, luxury pen, and premium pencil sets</p>
+            <h2>Bespoke Gift Packaging Box</h2>
+            <p>Premium luxury gift boxes perfectly curated with dynamic custom watches, pens, and pencils</p>
         </div>
         <div class="products-grid">
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=500&auto=format&fit=crop" alt="Gents Premium Package"></div>
-                <h3>Gents Executive Curation Box</h3>
-                <p>Premium structured black box containing a metallic watch, luxury pen, and custom sketch items.</p>
-                <div class="product-price">Customize * Choices Dependent</div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=400&auto=format&fit=crop" alt="Floral Gift Box"></div>
+                <h3>Luxe Floral Curation Basket</h3>
+                <p>Stunning aesthetic setup bundled with delicate blooms and premium custom mug variants.</p>
+                <div class="product-price">Depends on your things *</div>
             </div>
             <div class="product-card">
-                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?q=80&w=500&auto=format&fit=crop" alt="Ladies Aesthetics Gift Box"></div>
-                <h3>Ladies Rose Luxury Curation</h3>
-                <p>Chic elegant packaging curated perfectly with custom aesthetics, watch alignments, and fine pens.</p>
-                <div class="product-price">Customize * Choices Dependent</div>
+                <div class="image-wrapper"><img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?q=80&w=400&auto=format&fit=crop" alt="Leather Journal Box"></div>
+                <h3>Executive Leather & Tech Curation</h3>
+                <p>Bespoke arrangement showcasing fine stationery items, premium watch layers, and accessories.</p>
+                <div class="product-price">Depends on your things *</div>
             </div>
         </div>
     </section>
@@ -259,13 +243,12 @@
                         <option>Mug with Heart Handle (Rs. 1,750)</option>
                         <option>Custom Magic Mug (Rs. 1,850)</option>
                         <option>Premium Coloured Mug (Rs. 1,900)</option>
-                        <option>Aesthetic Typography Tee (Rs. 1,850)</option>
-                        <option>Signature Font Black Tee (Rs. 1,850)</option>
-                        <option>Custom Monogram Hoodie (Rs. 1,850)</option>
-                        <option>Minimalist Elegant Studio Frame (Rs. 2,450)</option>
-                        <option>Classic Portrait Border Frame (Rs. 2,450)</option>
-                        <option>Gents Executive Curation Box (Customize * Price Dependent)</option>
-                        <option>Ladies Rose Luxury Curation (Customize * Price Dependent)</option>
+                        <option>Aesthetic Typography White Tee (Rs. 1,850)</option>
+                        <option>Signature Minimalist Black Tee (Rs. 1,850)</option>
+                        <option>Premium Urban Typography Tee (Rs. 1,850)</option>
+                        <option>Aesthetic Urdu Poetry Tee (Rs. 1,850)</option>
+                        <option>Luxe Floral Curation Basket (Depends on things)</option>
+                        <option>Executive Leather & Tech Curation (Depends on things)</option>
                     </select>
                 </div>
                 <div class="form-group">
